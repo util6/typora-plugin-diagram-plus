@@ -1,0 +1,27 @@
+.md-fences.md-diagram.md-focus {
+  display: flex;
+  background-color: var(--bg-color);
+  box-shadow: none;
+  border-radius: unset;
+  margin: 0 -10% !important;
+  padding: unset !important;
+
+  & > .CodeMirror {
+    width: 50%;
+    background-color: var(--rawblock-edit-panel-bd);
+  }
+
+  & > .md-diagram-panel {
+    position: unset;
+    width: 50%;
+  }
+
+  .CodeMirror .CodeMirror-scroll {
+    margin-top: 6px;
+  }
+
+  .code-tooltip,
+  .fence-enhance {
+    right: 50% !important;
+  }
+}
